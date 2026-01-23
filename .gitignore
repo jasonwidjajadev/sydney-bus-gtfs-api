@@ -1,3 +1,9 @@
+.DS_Store
+Thumbs.db
+
+transport_api_key.env
+z5494973.sqlite
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
