@@ -9,6 +9,8 @@
 
 A production-style **RESTful API** that ingests **real-world GTFS transit data** from Transport for NSW and exposes it via a **secure, role-based, documented backend service**.
 
+GTFS: https://gtfs.org/getting-started/what-is-GTFS/
+
 Built with **Flask-RESTX**, **JWT authentication**, and **SQLite**, this system supports transit planners, commuters, and administrators with real-world data ingestion, querying, visualisation, and export capabilities.
 
 ---
